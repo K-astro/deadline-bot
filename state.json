@@ -1,0 +1,97 @@
+{
+  "caha": {
+    "deadlines": [
+      "2026-10-14T14:00:00+00:00"
+    ],
+    "last_ok": "2026-12-24",
+    "release": null
+  },
+  "chandra": {
+    "deadlines": [
+      "2027-03-17T22:00:00+00:00"
+    ],
+    "last_ok": "2026-12-24",
+    "release": null
+  },
+  "cntac": {
+    "deadlines": [
+      "2026-10-05T15:00:00+00:00",
+      "2026-12-02"
+    ],
+    "last_ok": "2026-12-24",
+    "release": null
+  },
+  "eso-ftc": {
+    "deadlines": [
+      "2026-12-16T11:00:00+00:00"
+    ],
+    "last_ok": "2026-12-24",
+    "release": "2027-02-01"
+  },
+  "eso-regular": {
+    "deadlines": [],
+    "last_ok": "2026-12-24",
+    "release": "2027-07-01"
+  },
+  "hst": {
+    "deadlines": [
+      "2027-04-02T00:00:00+00:00"
+    ],
+    "last_ok": "2026-12-24",
+    "release": null
+  },
+  "jwst": {
+    "deadlines": [
+      "2026-10-01T00:00:00+00:00"
+    ],
+    "last_ok": "2026-12-24",
+    "release": null
+  },
+  "nicer": {
+    "deadlines": [
+      "2026-09-17T20:30:00+00:00"
+    ],
+    "last_ok": "2026-12-24",
+    "release": null
+  },
+  "noirlab": {
+    "deadlines": [
+      "2026-10-01T06:59:00+00:00"
+    ],
+    "last_ok": "2026-12-24",
+    "release": null
+  },
+  "not": {
+    "deadlines": [],
+    "last_ok": "2026-12-24",
+    "release": null
+  },
+  "nustar": {
+    "deadlines": [
+      "2027-01-28T21:30:00+00:00"
+    ],
+    "last_ok": "2026-12-24",
+    "release": null
+  },
+  "salt": {
+    "deadlines": [
+      "2027-01-29T16:00:00+00:00"
+    ],
+    "last_ok": "2026-12-24",
+    "release": null
+  },
+  "xmm": {
+    "deadlines": [
+      "2026-10-09T12:00:00+00:00"
+    ],
+    "last_ok": "2026-12-24",
+    "release": null
+  },
+  "xrism": {
+    "deadlines": [
+      "2026-02-27T21:30:00+00:00"
+    ],
+    "last_ok": "2026-12-24",
+    "release": null
+  }
+}

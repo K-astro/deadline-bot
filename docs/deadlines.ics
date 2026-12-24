@@ -1,0 +1,715 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//deadline-bot//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Telescope proposal deadlines
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+BEGIN:VEVENT
+UID:ccec975e6ed5870bf91a@deadline-bot
+DTSTAMP:20261224T205824Z
+DTSTART;VALUE=DATE:20260130
+DTEND;VALUE=DATE:20260131
+SUMMARY:28 days left: XRISM GO
+DESCRIPTION:Deadline: Fri 27 Feb 2026 22:30 CET\nThis is the NASA page. PI
+ s in Europe usually apply through ESA\, whose deadline can differ.\nSourc
+ e: https://heasarc.gsfc.nasa.gov/docs/xrism/proposals/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://heasarc.gsfc.nasa.gov/docs/xrism/proposals/
+END:VEVENT
+BEGIN:VEVENT
+UID:6e0aa82263013af3b4e1@deadline-bot
+DTSTAMP:20261224T205824Z
+DTSTART;VALUE=DATE:20260220
+DTEND;VALUE=DATE:20260221
+SUMMARY:7 days left: XRISM GO
+DESCRIPTION:Deadline: Fri 27 Feb 2026 22:30 CET\nThis is the NASA page. PI
+ s in Europe usually apply through ESA\, whose deadline can differ.\nSourc
+ e: https://heasarc.gsfc.nasa.gov/docs/xrism/proposals/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://heasarc.gsfc.nasa.gov/docs/xrism/proposals/
+END:VEVENT
+BEGIN:VEVENT
+UID:1f6a2cc8a0f092c054cc@deadline-bot
+DTSTAMP:20261224T205824Z
+DTSTART:20260227T210000Z
+DTEND:20260227T213000Z
+SUMMARY:DEADLINE: XRISM GO
+DESCRIPTION:Deadline: Fri 27 Feb 2026 22:30 CET\nThis is the NASA page. PI
+ s in Europe usually apply through ESA\, whose deadline can differ.\nSourc
+ e: https://heasarc.gsfc.nasa.gov/docs/xrism/proposals/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://heasarc.gsfc.nasa.gov/docs/xrism/proposals/
+END:VEVENT
+BEGIN:VEVENT
+UID:e76fbe1b03c345dacbc0@deadline-bot
+DTSTAMP:20261224T205824Z
+DTSTART;VALUE=DATE:20260820
+DTEND;VALUE=DATE:20260821
+SUMMARY:28 days left: NICER (archival data only)
+DESCRIPTION:Deadline: Thu 17 Sep 2026 22:30 CEST\nNICER ended operations i
+ n December 2026. Cycle 9 accepted archival proposals only.\nSource: https
+ ://heasarc.gsfc.nasa.gov/docs/nicer/proposals/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://heasarc.gsfc.nasa.gov/docs/nicer/proposals/
+END:VEVENT
+BEGIN:VEVENT
+UID:2f5a1d4bef0be4411033@deadline-bot
+DTSTAMP:20261224T205824Z
+DTSTART;VALUE=DATE:20260903
+DTEND;VALUE=DATE:20260904
+SUMMARY:28 days left: JWST GO
+DESCRIPTION:Deadline: Thu 01 Oct 2026 02:00 CEST\nSource: https://jwst-doc
+ s.stsci.edu/jwst-opportunities-and-policies
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://jwst-docs.stsci.edu/jwst-opportunities-and-policies
+END:VEVENT
+BEGIN:VEVENT
+UID:7d8155f24cafa5d51d69@deadline-bot
+DTSTAMP:20261224T205824Z
+DTSTART;VALUE=DATE:20260903
+DTEND;VALUE=DATE:20260904
+SUMMARY:28 days left: NOIRLab (Gemini\, SOAR\, WIYN\; community time incl.
+  Magellan)
+DESCRIPTION:Deadline: Thu 01 Oct 2026 08:59 CEST\nCheck eligibility for no
+ n-US PIs.\nSource: https://noirlab.edu/science/observing-noirlab/proposal
+ s/call-for-proposals/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://noirlab.edu/science/observing-noirlab/proposals/call-for-propo
+ sals/
+END:VEVENT
+BEGIN:VEVENT
+UID:e369411b5d0a202aaaf5@deadline-bot
+DTSTAMP:20261224T205824Z
+DTSTART;VALUE=DATE:20260907
+DTEND;VALUE=DATE:20260908
+SUMMARY:28 days left: CNTAC (Magellan and other telescopes\, Chilean time)
+DESCRIPTION:Deadline: Mon 05 Oct 2026 17:00 CEST\nCheck eligibility\; norm
+ ally needs a PI at a Chilean institution.\nSource: https://das.uchile.cl/
+ cntac/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://das.uchile.cl/cntac/
+END:VEVENT
+BEGIN:VEVENT
+UID:dd2f840dec54077c6025@deadline-bot
+DTSTAMP:20261224T205824Z
+DTSTART;VALUE=DATE:20260910
+DTEND;VALUE=DATE:20260911
+SUMMARY:7 days left: NICER (archival data only)
+DESCRIPTION:Deadline: Thu 17 Sep 2026 22:30 CEST\nNICER ended operations i
+ n December 2026. Cycle 9 accepted archival proposals only.\nSource: https
+ ://heasarc.gsfc.nasa.gov/docs/nicer/proposals/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://heasarc.gsfc.nasa.gov/docs/nicer/proposals/
+END:VEVENT
+BEGIN:VEVENT
+UID:37511f059caf79813a4d@deadline-bot
+DTSTAMP:20261224T205824Z
+DTSTART;VALUE=DATE:20260911
+DTEND;VALUE=DATE:20260912
+SUMMARY:28 days left: XMM-Newton AO
+DESCRIPTION:Deadline: Fri 09 Oct 2026 14:00 CEST\nSource: https://www.cosm
+ os.esa.int/web/xmm-newton
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.cosmos.esa.int/web/xmm-newton
+END:VEVENT
+BEGIN:VEVENT
+UID:64bdd670a3a2716ec11e@deadline-bot
+DTSTAMP:20261224T205824Z
+DTSTART;VALUE=DATE:20260916
+DTEND;VALUE=DATE:20260917
+SUMMARY:28 days left: Calar Alto 2.2 m and 3.5 m
+DESCRIPTION:Deadline: Wed 14 Oct 2026 16:00 CEST\nSpanish open time. Check
+  eligibility and possible costs for other PIs.\nSource: https://www.caha.
+ es/APPS/CfP/public/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.caha.es/APPS/CfP/public/
+END:VEVENT
+BEGIN:VEVENT
+UID:42df3aa46ce5f3780f53@deadline-bot
+DTSTAMP:20261224T205824Z
+DTSTART:20260917T200000Z
+DTEND:20260917T203000Z
+SUMMARY:DEADLINE: NICER (archival data only)
+DESCRIPTION:Deadline: Thu 17 Sep 2026 22:30 CEST\nNICER ended operations i
+ n December 2026. Cycle 9 accepted archival proposals only.\nSource: https
+ ://heasarc.gsfc.nasa.gov/docs/nicer/proposals/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://heasarc.gsfc.nasa.gov/docs/nicer/proposals/
+END:VEVENT
+BEGIN:VEVENT
+UID:88de0ef63791c3b43fb8@deadline-bot
+DTSTAMP:20261224T205824Z
+DTSTART;VALUE=DATE:20260924
+DTEND;VALUE=DATE:20260925
+SUMMARY:7 days left: JWST GO
+DESCRIPTION:Deadline: Thu 01 Oct 2026 02:00 CEST\nSource: https://jwst-doc
+ s.stsci.edu/jwst-opportunities-and-policies
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://jwst-docs.stsci.edu/jwst-opportunities-and-policies
+END:VEVENT
+BEGIN:VEVENT
+UID:1ad7a184c0e8d138ea53@deadline-bot
+DTSTAMP:20261224T205824Z
+DTSTART;VALUE=DATE:20260924
+DTEND;VALUE=DATE:20260925
+SUMMARY:7 days left: NOIRLab (Gemini\, SOAR\, WIYN\; community time incl. 
+ Magellan)
+DESCRIPTION:Deadline: Thu 01 Oct 2026 08:59 CEST\nCheck eligibility for no
+ n-US PIs.\nSource: https://noirlab.edu/science/observing-noirlab/proposal
+ s/call-for-proposals/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://noirlab.edu/science/observing-noirlab/proposals/call-for-propo
+ sals/
+END:VEVENT
+BEGIN:VEVENT
+UID:38a1f48113a3e7d3c794@deadline-bot
+DTSTAMP:20261224T205824Z
+DTSTART;VALUE=DATE:20260928
+DTEND;VALUE=DATE:20260929
+SUMMARY:7 days left: CNTAC (Magellan and other telescopes\, Chilean time)
+DESCRIPTION:Deadline: Mon 05 Oct 2026 17:00 CEST\nCheck eligibility\; norm
+ ally needs a PI at a Chilean institution.\nSource: https://das.uchile.cl/
+ cntac/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://das.uchile.cl/cntac/
+END:VEVENT
+BEGIN:VEVENT
+UID:8fbb76cfe68a1b659d92@deadline-bot
+DTSTAMP:20261224T205824Z
+DTSTART:20260930T233000Z
+DTEND:20261001T000000Z
+SUMMARY:DEADLINE: JWST GO
+DESCRIPTION:Deadline: Thu 01 Oct 2026 02:00 CEST\nSource: https://jwst-doc
+ s.stsci.edu/jwst-opportunities-and-policies
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://jwst-docs.stsci.edu/jwst-opportunities-and-policies
+END:VEVENT
+BEGIN:VEVENT
+UID:11eb2f49fe77803cf365@deadline-bot
+DTSTAMP:20261224T205824Z
+DTSTART:20261001T062900Z
+DTEND:20261001T065900Z
+SUMMARY:DEADLINE: NOIRLab (Gemini\, SOAR\, WIYN\; community time incl. Mag
+ ellan)
+DESCRIPTION:Deadline: Thu 01 Oct 2026 08:59 CEST\nCheck eligibility for no
+ n-US PIs.\nSource: https://noirlab.edu/science/observing-noirlab/proposal
+ s/call-for-proposals/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://noirlab.edu/science/observing-noirlab/proposals/call-for-propo
+ sals/
+END:VEVENT
+BEGIN:VEVENT
+UID:7ae1f7fcb2041403ee67@deadline-bot
+DTSTAMP:20261224T205824Z
+DTSTART;VALUE=DATE:20261002
+DTEND;VALUE=DATE:20261003
+SUMMARY:7 days left: XMM-Newton AO
+DESCRIPTION:Deadline: Fri 09 Oct 2026 14:00 CEST\nSource: https://www.cosm
+ os.esa.int/web/xmm-newton
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.cosmos.esa.int/web/xmm-newton
+END:VEVENT
+BEGIN:VEVENT
+UID:e4e09890bfeb09eea25b@deadline-bot
+DTSTAMP:20261224T205824Z
+DTSTART:20261005T143000Z
+DTEND:20261005T150000Z
+SUMMARY:DEADLINE: CNTAC (Magellan and other telescopes\, Chilean time)
+DESCRIPTION:Deadline: Mon 05 Oct 2026 17:00 CEST\nCheck eligibility\; norm
+ ally needs a PI at a Chilean institution.\nSource: https://das.uchile.cl/
+ cntac/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://das.uchile.cl/cntac/
+END:VEVENT
+BEGIN:VEVENT
+UID:269d20584e9461762f1c@deadline-bot
+DTSTAMP:20261224T205824Z
+DTSTART;VALUE=DATE:20261007
+DTEND;VALUE=DATE:20261008
+SUMMARY:7 days left: Calar Alto 2.2 m and 3.5 m
+DESCRIPTION:Deadline: Wed 14 Oct 2026 16:00 CEST\nSpanish open time. Check
+  eligibility and possible costs for other PIs.\nSource: https://www.caha.
+ es/APPS/CfP/public/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.caha.es/APPS/CfP/public/
+END:VEVENT
+BEGIN:VEVENT
+UID:8a9ea9b9a9841d34b85d@deadline-bot
+DTSTAMP:20261224T205824Z
+DTSTART:20261009T113000Z
+DTEND:20261009T120000Z
+SUMMARY:DEADLINE: XMM-Newton AO
+DESCRIPTION:Deadline: Fri 09 Oct 2026 14:00 CEST\nSource: https://www.cosm
+ os.esa.int/web/xmm-newton
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.cosmos.esa.int/web/xmm-newton
+END:VEVENT
+BEGIN:VEVENT
+UID:cbe80f0e0367ef01d411@deadline-bot
+DTSTAMP:20261224T205824Z
+DTSTART:20261014T133000Z
+DTEND:20261014T140000Z
+SUMMARY:DEADLINE: Calar Alto 2.2 m and 3.5 m
+DESCRIPTION:Deadline: Wed 14 Oct 2026 16:00 CEST\nSpanish open time. Check
+  eligibility and possible costs for other PIs.\nSource: https://www.caha.
+ es/APPS/CfP/public/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.caha.es/APPS/CfP/public/
+END:VEVENT
+BEGIN:VEVENT
+UID:a168defe09c4277af3a4@deadline-bot
+DTSTAMP:20261224T205824Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+SUMMARY:28 days left: CNTAC (Magellan and other telescopes\, Chilean time)
+DESCRIPTION:Deadline: Wed 02 Dec 2026 (no time given)\nCheck eligibility\;
+  normally needs a PI at a Chilean institution.\nSource: https://das.uchil
+ e.cl/cntac/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://das.uchile.cl/cntac/
+END:VEVENT
+BEGIN:VEVENT
+UID:7fcc622dcfa301b28fef@deadline-bot
+DTSTAMP:20261224T205824Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:28 days left: ESO Fast Track Channel (VLT/VLTI only\, e.g. X-shoot
+ er)
+DESCRIPTION:Deadline: Wed 16 Dec 2026 12:00 CET\nSource: https://www.eso.o
+ rg/sci/observing/phase1/fast-track-channel.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.eso.org/sci/observing/phase1/fast-track-channel.html
+END:VEVENT
+BEGIN:VEVENT
+UID:6c16c22a86a33e8b7975@deadline-bot
+DTSTAMP:20261224T205824Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:7 days left: CNTAC (Magellan and other telescopes\, Chilean time)
+DESCRIPTION:Deadline: Wed 02 Dec 2026 (no time given)\nCheck eligibility\;
+  normally needs a PI at a Chilean institution.\nSource: https://das.uchil
+ e.cl/cntac/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://das.uchile.cl/cntac/
+END:VEVENT
+BEGIN:VEVENT
+UID:fed4d99b10e9a5c96669@deadline-bot
+DTSTAMP:20261224T205824Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:DEADLINE: CNTAC (Magellan and other telescopes\, Chilean time)
+DESCRIPTION:Deadline: Wed 02 Dec 2026 (no time given)\nCheck eligibility\;
+  normally needs a PI at a Chilean institution.\nSource: https://das.uchil
+ e.cl/cntac/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://das.uchile.cl/cntac/
+END:VEVENT
+BEGIN:VEVENT
+UID:43999e5f0046b18579d3@deadline-bot
+DTSTAMP:20261224T205824Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:7 days left: ESO Fast Track Channel (VLT/VLTI only\, e.g. X-shoote
+ r)
+DESCRIPTION:Deadline: Wed 16 Dec 2026 12:00 CET\nSource: https://www.eso.o
+ rg/sci/observing/phase1/fast-track-channel.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.eso.org/sci/observing/phase1/fast-track-channel.html
+END:VEVENT
+BEGIN:VEVENT
+UID:10415d87e1596d3cd4e7@deadline-bot
+DTSTAMP:20261224T205824Z
+DTSTART:20261216T103000Z
+DTEND:20261216T110000Z
+SUMMARY:DEADLINE: ESO Fast Track Channel (VLT/VLTI only\, e.g. X-shooter)
+DESCRIPTION:Deadline: Wed 16 Dec 2026 12:00 CET\nSource: https://www.eso.o
+ rg/sci/observing/phase1/fast-track-channel.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.eso.org/sci/observing/phase1/fast-track-channel.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ee9afc8841be93261573@deadline-bot
+DTSTAMP:20261224T205824Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:28 days left: NuSTAR GO
+DESCRIPTION:Deadline: Thu 28 Jan 2027 22:30 CET\nSource: https://heasarc.g
+ sfc.nasa.gov/docs/nustar/nustar_prop.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://heasarc.gsfc.nasa.gov/docs/nustar/nustar_prop.html
+END:VEVENT
+BEGIN:VEVENT
+UID:9be31c23331c48db76ef@deadline-bot
+DTSTAMP:20261224T205824Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:28 days left: SALT Phase I
+DESCRIPTION:Deadline: Fri 29 Jan 2027 17:00 CET\nCheck eligibility\; time 
+ is allocated through the SALT partners.\nSource: https://astronomers.salt
+ .ac.za/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://astronomers.salt.ac.za/
+END:VEVENT
+BEGIN:VEVENT
+UID:5112f32fec04eb92f758@deadline-bot
+DTSTAMP:20261224T205824Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:7 days left: NuSTAR GO
+DESCRIPTION:Deadline: Thu 28 Jan 2027 22:30 CET\nSource: https://heasarc.g
+ sfc.nasa.gov/docs/nustar/nustar_prop.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://heasarc.gsfc.nasa.gov/docs/nustar/nustar_prop.html
+END:VEVENT
+BEGIN:VEVENT
+UID:f2df7813b1b4d9ef1076@deadline-bot
+DTSTAMP:20261224T205824Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:7 days left: SALT Phase I
+DESCRIPTION:Deadline: Fri 29 Jan 2027 17:00 CET\nCheck eligibility\; time 
+ is allocated through the SALT partners.\nSource: https://astronomers.salt
+ .ac.za/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://astronomers.salt.ac.za/
+END:VEVENT
+BEGIN:VEVENT
+UID:1e722eefc9d81b5a773d@deadline-bot
+DTSTAMP:20261224T205824Z
+DTSTART:20270128T210000Z
+DTEND:20270128T213000Z
+SUMMARY:DEADLINE: NuSTAR GO
+DESCRIPTION:Deadline: Thu 28 Jan 2027 22:30 CET\nSource: https://heasarc.g
+ sfc.nasa.gov/docs/nustar/nustar_prop.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://heasarc.gsfc.nasa.gov/docs/nustar/nustar_prop.html
+END:VEVENT
+BEGIN:VEVENT
+UID:57c943560784d08098e5@deadline-bot
+DTSTAMP:20261224T205824Z
+DTSTART:20270129T153000Z
+DTEND:20270129T160000Z
+SUMMARY:DEADLINE: SALT Phase I
+DESCRIPTION:Deadline: Fri 29 Jan 2027 17:00 CET\nCheck eligibility\; time 
+ is allocated through the SALT partners.\nSource: https://astronomers.salt
+ .ac.za/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://astronomers.salt.ac.za/
+END:VEVENT
+BEGIN:VEVENT
+UID:d1a1da2be8f31a9d39dc@deadline-bot
+DTSTAMP:20261224T205824Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:[TENTATIVE] ESO Fast Track Channel (VLT/VLTI only\, e.g. X-shooter
+ ) - call expected this month
+DESCRIPTION:Month announced on the page\; exact day unknown.\nSource: http
+ s://www.eso.org/sci/observing/phase1/fast-track-channel.html
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+URL:https://www.eso.org/sci/observing/phase1/fast-track-channel.html
+END:VEVENT
+BEGIN:VEVENT
+UID:9aaaa336cf4d8dbe7ea2@deadline-bot
+DTSTAMP:20261224T205824Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:28 days left: Chandra
+DESCRIPTION:Deadline: Wed 17 Mar 2027 23:00 CET\nSource: https://cxc.harva
+ rd.edu/proposer/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://cxc.harvard.edu/proposer/
+END:VEVENT
+BEGIN:VEVENT
+UID:fae92a2496d61fa4490c@deadline-bot
+DTSTAMP:20261224T205824Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:[TENTATIVE] XRISM GO deadline
+DESCRIPTION:ESTIMATE from earlier cycles. Not an official date. This is th
+ e NASA page. PIs in Europe usually apply through ESA\, whose deadline can
+  differ.\nSource: https://heasarc.gsfc.nasa.gov/docs/xrism/proposals/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+URL:https://heasarc.gsfc.nasa.gov/docs/xrism/proposals/
+END:VEVENT
+BEGIN:VEVENT
+UID:525773d8d4ec1766f0b3@deadline-bot
+DTSTAMP:20261224T205824Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:28 days left: HST GO
+DESCRIPTION:Deadline: Fri 02 Apr 2027 02:00 CEST\nSource: https://hst-docs
+ .stsci.edu/hsp
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://hst-docs.stsci.edu/hsp
+END:VEVENT
+BEGIN:VEVENT
+UID:d48708f013c6fc65d6c1@deadline-bot
+DTSTAMP:20261224T205824Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:7 days left: Chandra
+DESCRIPTION:Deadline: Wed 17 Mar 2027 23:00 CET\nSource: https://cxc.harva
+ rd.edu/proposer/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://cxc.harvard.edu/proposer/
+END:VEVENT
+BEGIN:VEVENT
+UID:0384f37c6d0592d213e1@deadline-bot
+DTSTAMP:20261224T205824Z
+DTSTART:20270317T213000Z
+DTEND:20270317T220000Z
+SUMMARY:DEADLINE: Chandra
+DESCRIPTION:Deadline: Wed 17 Mar 2027 23:00 CET\nSource: https://cxc.harva
+ rd.edu/proposer/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://cxc.harvard.edu/proposer/
+END:VEVENT
+BEGIN:VEVENT
+UID:b348d31044462c02afa7@deadline-bot
+DTSTAMP:20261224T205824Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:7 days left: HST GO
+DESCRIPTION:Deadline: Fri 02 Apr 2027 02:00 CEST\nSource: https://hst-docs
+ .stsci.edu/hsp
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://hst-docs.stsci.edu/hsp
+END:VEVENT
+BEGIN:VEVENT
+UID:e4ec434b9464ef2ed7cd@deadline-bot
+DTSTAMP:20261224T205824Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:[TENTATIVE] NOIRLab (Gemini\, SOAR\, WIYN\; community time incl. M
+ agellan) deadline
+DESCRIPTION:ESTIMATE from earlier cycles. Not an official date. Check elig
+ ibility for non-US PIs.\nSource: https://noirlab.edu/science/observing-no
+ irlab/proposals/call-for-proposals/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+URL:https://noirlab.edu/science/observing-noirlab/proposals/call-for-propo
+ sals/
+END:VEVENT
+BEGIN:VEVENT
+UID:c48c664d67f97bbf9c9e@deadline-bot
+DTSTAMP:20261224T205824Z
+DTSTART:20270401T233000Z
+DTEND:20270402T000000Z
+SUMMARY:DEADLINE: HST GO
+DESCRIPTION:Deadline: Fri 02 Apr 2027 02:00 CEST\nSource: https://hst-docs
+ .stsci.edu/hsp
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://hst-docs.stsci.edu/hsp
+END:VEVENT
+BEGIN:VEVENT
+UID:52e45725184a5716ad43@deadline-bot
+DTSTAMP:20261224T205824Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:[TENTATIVE] CNTAC (Magellan and other telescopes\, Chilean time) d
+ eadline
+DESCRIPTION:ESTIMATE from earlier cycles. Not an official date. Check elig
+ ibility\; normally needs a PI at a Chilean institution.\nSource: https://
+ das.uchile.cl/cntac/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+URL:https://das.uchile.cl/cntac/
+END:VEVENT
+BEGIN:VEVENT
+UID:67f81151bfe44fb129a9@deadline-bot
+DTSTAMP:20261224T205824Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:[TENTATIVE] Calar Alto 2.2 m and 3.5 m deadline
+DESCRIPTION:ESTIMATE from earlier cycles. Not an official date. Spanish op
+ en time. Check eligibility and possible costs for other PIs.\nSource: htt
+ ps://www.caha.es/APPS/CfP/public/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+URL:https://www.caha.es/APPS/CfP/public/
+END:VEVENT
+BEGIN:VEVENT
+UID:8bcf5da7f47d4c0b277f@deadline-bot
+DTSTAMP:20261224T205824Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:[TENTATIVE] NOT (Nordic Optical Telescope) deadline
+DESCRIPTION:ESTIMATE from earlier cycles. Not an official date. The page s
+ ays only "~15th". Check eligibility\; other PIs may have to pay a contrib
+ ution.\nSource: https://www.not.iac.es/observing/proposals/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+URL:https://www.not.iac.es/observing/proposals/
+END:VEVENT
+BEGIN:VEVENT
+UID:94f32125a1fb786f5d3c@deadline-bot
+DTSTAMP:20261224T205824Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:[TENTATIVE] ESO regular call (X-shooter\, SOXS\, FORS2\, UVES\, MU
+ SE) - call expected this month
+DESCRIPTION:Month announced on the page\; exact day unknown.\nSource: http
+ s://www.eso.org/sci/observing/phase1/proposals.html
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+URL:https://www.eso.org/sci/observing/phase1/proposals.html
+END:VEVENT
+BEGIN:VEVENT
+UID:f8fdaf831b6db587fdd5@deadline-bot
+DTSTAMP:20261224T205824Z
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270808
+SUMMARY:[TENTATIVE] SALT Phase I deadline
+DESCRIPTION:ESTIMATE from earlier cycles. Not an official date. Check elig
+ ibility\; time is allocated through the SALT partners.\nSource: https://a
+ stronomers.salt.ac.za/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+URL:https://astronomers.salt.ac.za/
+END:VEVENT
+BEGIN:VEVENT
+UID:8d9b4b0964af7b61b789@deadline-bot
+DTSTAMP:20261224T205824Z
+DTSTART;VALUE=DATE:20270922
+DTEND;VALUE=DATE:20270923
+SUMMARY:[TENTATIVE] ESO regular call (X-shooter\, SOXS\, FORS2\, UVES\, MU
+ SE) deadline
+DESCRIPTION:ESTIMATE from earlier cycles. Not an official date.\nSource: h
+ ttps://www.eso.org/sci/observing/phase1/proposals.html
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+URL:https://www.eso.org/sci/observing/phase1/proposals.html
+END:VEVENT
+BEGIN:VEVENT
+UID:22ef4dd40614b69c5c47@deadline-bot
+DTSTAMP:20261224T205824Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:[TENTATIVE] NOIRLab (Gemini\, SOAR\, WIYN\; community time incl. M
+ agellan) deadline
+DESCRIPTION:ESTIMATE from earlier cycles. Not an official date. Check elig
+ ibility for non-US PIs.\nSource: https://noirlab.edu/science/observing-no
+ irlab/proposals/call-for-proposals/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+URL:https://noirlab.edu/science/observing-noirlab/proposals/call-for-propo
+ sals/
+END:VEVENT
+BEGIN:VEVENT
+UID:72878f7b580b10ff4bc2@deadline-bot
+DTSTAMP:20261224T205824Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:[TENTATIVE] JWST GO deadline
+DESCRIPTION:ESTIMATE from earlier cycles. Not an official date.\nSource: h
+ ttps://jwst-docs.stsci.edu/jwst-opportunities-and-policies
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+URL:https://jwst-docs.stsci.edu/jwst-opportunities-and-policies
+END:VEVENT
+BEGIN:VEVENT
+UID:a490b8fb777dd988c6d0@deadline-bot
+DTSTAMP:20261224T205824Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271006
+SUMMARY:[TENTATIVE] CNTAC (Magellan and other telescopes\, Chilean time) d
+ eadline
+DESCRIPTION:ESTIMATE from earlier cycles. Not an official date. Check elig
+ ibility\; normally needs a PI at a Chilean institution.\nSource: https://
+ das.uchile.cl/cntac/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+URL:https://das.uchile.cl/cntac/
+END:VEVENT
+BEGIN:VEVENT
+UID:de49f789c847d637dcca@deadline-bot
+DTSTAMP:20261224T205824Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:[TENTATIVE] XMM-Newton AO deadline
+DESCRIPTION:ESTIMATE from earlier cycles. Not an official date.\nSource: h
+ ttps://www.cosmos.esa.int/web/xmm-newton
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+URL:https://www.cosmos.esa.int/web/xmm-newton
+END:VEVENT
+BEGIN:VEVENT
+UID:0117d29908fba7979a46@deadline-bot
+DTSTAMP:20261224T205824Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271015
+SUMMARY:[TENTATIVE] Calar Alto 2.2 m and 3.5 m deadline
+DESCRIPTION:ESTIMATE from earlier cycles. Not an official date. Spanish op
+ en time. Check eligibility and possible costs for other PIs.\nSource: htt
+ ps://www.caha.es/APPS/CfP/public/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+URL:https://www.caha.es/APPS/CfP/public/
+END:VEVENT
+BEGIN:VEVENT
+UID:9058d0b3d5ad272ababd@deadline-bot
+DTSTAMP:20261224T205824Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271116
+SUMMARY:[TENTATIVE] NOT (Nordic Optical Telescope) deadline
+DESCRIPTION:ESTIMATE from earlier cycles. Not an official date. The page s
+ ays only "~15th". Check eligibility\; other PIs may have to pay a contrib
+ ution.\nSource: https://www.not.iac.es/observing/proposals/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+URL:https://www.not.iac.es/observing/proposals/
+END:VEVENT
+BEGIN:VEVENT
+UID:f88ca2de96f3fbac1e93@deadline-bot
+DTSTAMP:20261224T205824Z
+DTSTART;VALUE=DATE:20280128
+DTEND;VALUE=DATE:20280129
+SUMMARY:[TENTATIVE] NuSTAR GO deadline
+DESCRIPTION:ESTIMATE from earlier cycles. Not an official date.\nSource: h
+ ttps://heasarc.gsfc.nasa.gov/docs/nustar/nustar_prop.html
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+URL:https://heasarc.gsfc.nasa.gov/docs/nustar/nustar_prop.html
+END:VEVENT
+END:VCALENDAR

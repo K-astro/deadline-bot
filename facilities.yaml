@@ -1,0 +1,130 @@
+# Facilities to watch. See README.md ("Adding a telescope").
+settings:
+  display_timezone: Europe/Berlin
+  # Extra all-day "N days left" events for confirmed deadlines. [] switches them off.
+  reminder_days: [28, 7]
+
+# deadline:  regular expression; {DATE} stands for any date. Time and timezone are
+#            read from the text just after the date.
+# timezone:  used if the page gives a time without a timezone.
+# release:   optional pattern for a call announcement month; {MONTH} = "July 2027".
+# closed:    optional text showing the page is healthy although it lists no deadline.
+# estimate:  usual deadline(s), MM-DD, shown as [TENTATIVE] until a real date appears.
+facilities:
+  - id: nustar
+    name: NuSTAR GO
+    url: https://heasarc.gsfc.nasa.gov/docs/nustar/nustar_prop.html
+    deadline: 'proposals due:?\s*{DATE}'
+    timezone: America/New_York
+    estimate: ['01-28']
+
+  - id: xmm
+    name: XMM-Newton AO
+    url: https://www.cosmos.esa.int/web/xmm-newton
+    deadline: 'Due date for Proposals:?\s*{DATE}'
+    timezone: UTC
+    estimate: ['10-09']
+
+  - id: eso-regular
+    name: ESO regular call (X-shooter, SOXS, FORS2, UVES, MUSE)
+    url: https://www.eso.org/sci/observing/phase1/proposals.html
+    deadline: 'deadline[^.]{0,200}?{DATE}'
+    release: 'next call will be released in {MONTH}'
+    closed: 'Call for Proposals for the regular cycles is currently closed'
+    timezone: Europe/Berlin
+    estimate: ['09-22']
+
+  - id: eso-ftc
+    name: ESO Fast Track Channel (VLT/VLTI only, e.g. X-shooter)
+    url: https://www.eso.org/sci/observing/phase1/fast-track-channel.html
+    deadline: 'deadline for the Fast Track Channel call.{0,120}?is:?\s*{DATE}'
+    release: 'call for proposals for the .{0,160}?will be announced in {MONTH}'
+    timezone: Europe/Berlin
+
+  - id: nicer
+    name: NICER (archival data only)
+    url: https://heasarc.gsfc.nasa.gov/docs/nicer/proposals/
+    deadline: '{DATE}.{0,20}?Cycle \d+ Phase 1 Proposals Due'
+    timezone: America/New_York
+    note: NICER ended operations in December 2026. Cycle 9 accepted archival proposals only.
+
+  - id: chandra
+    name: Chandra
+    url: https://cxc.harvard.edu/proposer/
+    deadline: 'Cycle \d+ (?:proposal )?deadline is\s*{DATE}'
+    timezone: America/New_York
+    estimate: ['03-17']
+
+  - id: jwst
+    name: JWST GO
+    url: https://jwst-docs.stsci.edu/jwst-opportunities-and-policies
+    deadline: 'next deadline for (?:the )?JWST proposal submission is\s*(?:\w+day,?\s*)?{DATE}'
+    timezone: America/New_York
+    estimate: ['10-01']
+
+  - id: hst
+    name: HST GO
+    url: https://hst-docs.stsci.edu/hsp
+    deadline: 'next deadline for (?:the )?HST proposal submission is\s*(?:\w+day,?\s*)?{DATE}'
+    timezone: America/New_York
+    estimate: ['04-01']
+
+  - id: cntac
+    name: CNTAC (Magellan and other telescopes, Chilean time)
+    url: https://das.uchile.cl/cntac/
+    deadline: '{DATE}:?\s*Deadline for (?:Fast Track )?proposal submission'
+    timezone: America/Santiago
+    note: Check eligibility; normally needs a PI at a Chilean institution.
+    estimate: ['04-10', '10-05']
+
+  - id: noirlab
+    name: NOIRLab (Gemini, SOAR, WIYN; community time incl. Magellan)
+    url: https://noirlab.edu/science/observing-noirlab/proposals/call-for-proposals/
+    deadline: 'Deadline is\s*{DATE}'
+    timezone: America/Phoenix
+    note: Check eligibility for non-US PIs.
+    estimate: ['03-31', '09-30']
+
+  - id: salt
+    name: SALT Phase I
+    url: https://astronomers.salt.ac.za/
+    deadline: '{DATE}(?: at)?.{0,15}?Phase I Deadline'
+    timezone: UTC
+    note: Check eligibility; time is allocated through the SALT partners.
+    estimate: ['01-30', '08-07']
+
+  - id: caha
+    name: Calar Alto 2.2 m and 3.5 m
+    url: https://www.caha.es/APPS/CfP/public/
+    deadline: 'DEADLINE FOR \w+ 20\d\d PROPOSALS:?\s*{DATE}'
+    timezone: UTC
+    note: Spanish open time. Check eligibility and possible costs for other PIs.
+    estimate: ['04-10', '10-14']
+
+  # The NOT page gives only approximate deadlines, so these stay [TENTATIVE]
+  # unless an exact date appears there.
+  - id: not
+    name: NOT (Nordic Optical Telescope)
+    url: https://www.not.iac.es/observing/proposals/
+    deadline: 'proposal deadline:?\s*{DATE}'
+    closed: '~15th of May.{0,60}?~15th of November'
+    timezone: Atlantic/Canary
+    note: The page says only "~15th". Check eligibility; other PIs may have to pay a contribution.
+    estimate: ['05-15', '11-15']
+
+  - id: xrism
+    name: XRISM GO
+    url: https://heasarc.gsfc.nasa.gov/docs/xrism/proposals/
+    deadline: 'Cycle \d+ due dates?:?\s*{DATE}'
+    timezone: America/New_York
+    note: This is the NASA page. PIs in Europe usually apply through ESA, whose deadline can differ.
+    estimate: ['02-27']
+
+# Deadlines typed in by hand, for sites the bot cannot read. Example:
+# manual:
+#   - name: NOT Period 76
+#     date: 2027-05-14
+#     time: '23:59'              # optional
+#     timezone: Atlantic/Canary  # optional
+#     url: https://www.not.iac.es/observing/proposals/
+manual: []
