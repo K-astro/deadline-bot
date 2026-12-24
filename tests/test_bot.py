@@ -53,6 +53,15 @@ class Tests(unittest.TestCase):
         ics = b.make_ics(b.build_events(cfg, {"x": {"deadlines": ["2027-01-28"]}}, NOW), NOW)
         self.assertTrue(all(len(l.encode()) <= 75 for l in ics.split("\r\n")))
 
+    def test_page(self):
+        cfg = {"settings": {"reminder_days": [7], "display_timezone": "Europe/Berlin"},
+               "facilities": [dict(FAC, name="A<b> & C", url="https://x.org")]}
+        st = {"x": {"deadlines": ["2026-01-28", "2027-01-28T21:30:00+00:00"]}}
+        page = b.make_page(b.build_events(cfg, st, NOW), NOW, "Europe/Berlin")
+        self.assertIn("A&lt;b&gt; &amp; C", page)
+        self.assertEqual(page.count("data-due="), 1)      # past date and reminder left out
+        self.assertIn("22:30 CET", page)
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Telescope proposal deadlines</title>
+<meta name="description" content="Upcoming proposal deadlines for X-ray, space and ground-based telescopes, updated weekly.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root { --ink: #1a1a1a; --paper: #f9f9f9; --accent: #3f51b5; --highlight: #7b1fa2; --muted: #595959; --line: rgba(0,0,0,.12); }
+* { box-sizing: border-box; }
+body { margin: 0; font: 1.2rem/1.5 'Cormorant Garamond', Georgia, serif; background: var(--paper); color: var(--ink); }
+.container { max-width: 800px; margin: 0 auto; padding: 3.5rem 2rem; }
+header { border-bottom: 1px solid var(--line); padding-bottom: 1.5rem; }
+h1, h2, time, .left { font-family: 'Space Mono', monospace; }
+h1 { font-size: 2.1rem; line-height: 1.2; letter-spacing: -.03em; margin: 0 0 .75rem; }
+h2 { font-size: 1.25rem; margin: 2.75rem 0 .25rem; }
+p { margin: .4rem 0; }
+a { color: var(--accent); text-underline-offset: 3px; }
+a:hover { color: var(--highlight); }
+.muted { color: var(--muted); }
+ul { list-style: none; margin: .75rem 0 0; padding: 0; }
+li { display: grid; grid-template-columns: 14.5rem 1fr auto; gap: 0 1.5rem; align-items: baseline; padding: .8rem 0; border-top: 1px solid var(--line); }
+li[hidden] { display: none; }
+time { font-size: .85rem; }
+.name { font-weight: 600; }
+.note { display: block; font-size: 1.05rem; color: var(--muted); }
+.left { font-size: .85rem; white-space: nowrap; }
+.soon { color: var(--highlight); font-weight: 700; }
+code { font: .8rem 'Space Mono', monospace; overflow-wrap: anywhere; }
+footer { margin-top: 3rem; padding-top: 1.25rem; border-top: 1px solid var(--line); font-size: 1.05rem; }
+@media (max-width: 640px) {
+  .container { padding: 2rem 1.25rem; }
+  h1 { font-size: 1.6rem; }
+  li { grid-template-columns: 1fr auto; }
+  .what { grid-column: 1 / -1; grid-row: 2; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+<header>
+<h1>Telescope proposal deadlines</h1>
+<p>Read automatically from the observatories' own pages. Always confirm a date there before relying on it.</p>
+<p class="muted">Last updated $updated. Times are in $timezone time.</p>
+</header>
+<main>
+<h2>Official deadlines</h2>
+$confirmed
+<h2>Estimates and expected calls</h2>
+<p class="muted">Not official. Based on earlier cycles, or on a month the observatory has named.</p>
+$tentative
+<h2>Add to your calendar</h2>
+<p>In Google Calendar, choose Other calendars, +, From URL, and paste this link. Other calendar apps can subscribe to it too.</p>
+<p><a href="deadlines.ics"><code id="feed">deadlines.ics</code></a></p>
+</main>
+<footer class="muted">The bot reads dates only. It cannot tell whether you are eligible or whether a call is limited to archival data.</footer>
+</div>
+<script>
+// The page is rebuilt weekly, so countdowns are worked out when it is opened.
+const feed = document.getElementById("feed");
+feed.textContent = feed.parentElement.href;
+for (const li of document.querySelectorAll("li[data-due]")) {
+  const due = new Date(li.dataset.due), ms = due - Date.now();
+  if (ms < 0) { li.hidden = true; continue; }
+  const days = Math.floor(ms / 864e5), out = li.querySelector(".left");
+  out.textContent = days < 1 ? "under 24 h left" : days === 1 ? "1 day left" : days + " days left";
+  if (days < 28) out.classList.add("soon");
+}
+</script>
+</body>
+</html>

@@ -2,12 +2,14 @@
 """Read proposal deadlines from observatory pages and write an iCalendar feed."""
 import argparse
 import hashlib
+import html
 import json
 import re
 import sys
 import time as clock
 from datetime import date, datetime, time, timedelta, timezone
 from pathlib import Path
+from string import Template
 from zoneinfo import ZoneInfo
 
 import requests
@@ -29,11 +31,12 @@ ZONES = [
     (r"\bMST\b|Mountain Standard", "America/Phoenix"),
 ]
 MAX_AHEAD = timedelta(days=550)   # anything further away is probably a misread
+ESTIMATE_NOTE = "ESTIMATE from earlier cycles. Not an official date."
 SAME_CYCLE = timedelta(days=75)   # an estimate this close to a real date is redundant
 
 
-def page_text(html):
-    soup = BeautifulSoup(html, "html.parser")
+def page_text(source):
+    soup = BeautifulSoup(source, "html.parser")
     for tag in soup(["script", "style"]):
         tag.decompose()
     return re.sub(r"\s+", " ", soup.get_text(" "))   # get_text skips HTML comments
@@ -200,7 +203,7 @@ def build_events(cfg, state, now):
                       "{} - call expected this month", "Month announced on the page; exact day unknown.")
         for d in estimates(fac, st.get("deadlines", []), now):
             tentative(f"{fac['id']}-estimate-{d}", fac["name"], d, fac["url"], note,
-                      "{} deadline", "ESTIMATE from earlier cycles. Not an official date.")
+                      "{} deadline", ESTIMATE_NOTE)
     for item in cfg.get("manual") or []:
         t = time.fromisoformat(item["time"]) if item.get("time") else None
         d = item["date"] if isinstance(item["date"], date) else date.fromisoformat(item["date"])
@@ -249,16 +252,50 @@ def make_ics(events, now):
     return "\r\n".join(map(fold, lines)) + "\r\n"
 
 
-def make_table(events, now):
-    rows = [f"# Upcoming deadlines\n\nLast run: {now:%Y-%m-%d %H:%M} UTC\n",
-            "| When | What | Status |", "|---|---|---|"]
+def upcoming(events, now):
+    """Events for the lists: no reminders, nothing that has passed."""
+    out = []
     for e in events:
         if e["kind"] == "reminder" or e["day"] < now.date().replace(day=1):
             continue
         if e["kind"] == "confirmed" and not is_future(e["start"], now):
             continue
         title = e["title"].removeprefix("DEADLINE: ").removeprefix("[TENTATIVE] ")
-        what = f"[{title}]({e['url']})" if e["url"] else title
+        out.append(dict(e, title=title))
+    return out
+
+
+def make_page(events, now, tz_name):
+    """Fill page_template.html with the upcoming deadlines."""
+    def rows(kind):
+        items = []
+        for e in upcoming(events, now):
+            if e["kind"] != kind:
+                continue
+            name = html.escape(e["title"].replace(" - call expected this month", ": call expected"))
+            text = e["note"].removeprefix(ESTIMATE_NOTE).strip()   # the section heading says this
+            if e["url"].startswith(("https://", "http://")):
+                name = f'<a href="{html.escape(e["url"])}">{name}</a>'
+            due = ""
+            if kind == "confirmed":
+                end = e["start"] if len(e["start"]) > 10 else f"{e['day'] + timedelta(days=1)}T00:00:00+00:00"
+                due = f' data-due="{end}"'
+            note = f'<span class="note">{html.escape(text)}</span>' if text else ""
+            items.append(f'<li{due}><time datetime="{e["start"]}">{html.escape(e["when"])}</time>'
+                         f'<span class="what"><span class="name">{name}</span>{note}</span>'
+                         f'<span class="left"></span></li>')
+        return "<ul>\n" + "\n".join(items) + "\n</ul>" if items else "<p>None at the moment.</p>"
+
+    template = Template((ROOT / "page_template.html").read_text())
+    return template.substitute(updated=f"{now.day} {now:%B %Y}", timezone=html.escape(tz_name.split("/")[-1].replace("_", " ")),
+                               confirmed=rows("confirmed"), tentative=rows("tentative"))
+
+
+def make_table(events, now):
+    rows = [f"# Upcoming deadlines\n\nLast run: {now:%Y-%m-%d %H:%M} UTC\n",
+            "| When | What | Status |", "|---|---|---|"]
+    for e in upcoming(events, now):
+        what = f"[{e['title']}]({e['url']})" if e["url"] else e["title"]
         rows.append(f"| {e['when']} | {what} | {e['kind']} |")
     return "\n".join(rows) + "\n"
 
@@ -293,6 +330,8 @@ def main():
     state_file.write_text(json.dumps(state, indent=2, sort_keys=True) + "\n")
     (ROOT / "docs" / "deadlines.ics").write_bytes(make_ics(events, now).encode())
     (ROOT / "DEADLINES.md").write_text(table)
+    tz_name = cfg["settings"].get("display_timezone", "UTC")
+    (ROOT / "docs" / "index.html").write_text(make_page(events, now, tz_name))
     # The workflow turns this file into a GitHub issue.
     (ROOT / "problems.md").write_text("\n".join(problems) + "\n" if problems else "")
 
